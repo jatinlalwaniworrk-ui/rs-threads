@@ -64,7 +64,7 @@ const pages = htmlFiles(dist).map((file) => {
   };
 });
 
-const order = ['/', '/products', '/shade-card', '/become-a-dealer', '/find-a-dealer', '/genuine', '/about', '/contact',
+const order = ['/', '/products', '/shade-card', '/find-a-dealer', '/genuine', '/about', '/contact',
   '/downloads', '/privacy', '/terms-of-use', '/terms-of-trade', '/404'];
 const rank = (p) => (order.includes(p) ? order.indexOf(p) : p.startsWith('/products/') ? 1.5 : 99);
 pages.sort((a, b) => rank(a.path) - rank(b.path) || a.path.localeCompare(b.path));

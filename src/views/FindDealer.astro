@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import dealers from '../data/dealers.json';
 import { linkOr404 } from '../lib/site';
 import { fill, isSet } from '../lib/todo';
-import { localePath, useStrings, type Lang } from '../i18n';
+import { useStrings, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -32,7 +32,6 @@ const states = [...byState.entries()].sort(([a], [b]) => a.localeCompare(b));
     {states.length === 0 ? (
       <div class="stack">
         <p>{h.empty}</p>
-        <a class="btn btn--primary" href={localePath(lang, '/become-a-dealer')}>{h.emptyCta}</a>
       </div>
     ) : (
       states.map(([state, list]) => (

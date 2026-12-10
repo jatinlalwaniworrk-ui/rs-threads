@@ -8,7 +8,7 @@ declare global {
   }
 }
 
-const LEAD_EVENTS = new Set(['enquiry_send', 'dealer_form_submit']);
+const LEAD_EVENTS = new Set(['enquiry_send']);
 
 /**
  * Send an event to Google Analytics (and the Meta Pixel for leads).

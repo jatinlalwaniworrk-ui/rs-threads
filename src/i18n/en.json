@@ -5,7 +5,6 @@
     "home": "Home",
     "products": "Products",
     "shadeCard": "Shade card",
-    "becomeDealer": "Become a dealer",
     "findDealer": "Find a dealer",
     "about": "About",
     "contact": "Contact",
@@ -213,9 +212,7 @@
         },
         {
           "title": "Dealers and wholesalers",
-          "text": "Stock Rose, RS and Jai Plus in your city. Dealer terms: [TODO]",
-          "link": "/become-a-dealer",
-          "linkText": "Become a dealer"
+          "text": "Stock Rose, RS and Jai Plus in your city."
         },
         {
           "title": "Garment manufacturers and ethnic-wear brands",
@@ -226,9 +223,6 @@
           "text": "Ask us for quality details before you order. Lab test reports: [TODO: only if we have real ones]"
         }
       ],
-      "dealerTitle": "Sell Rose in your city",
-      "dealerText": "We're adding dealers and distributors across India.",
-      "dealerCta": "Apply to be a dealer",
       "testimonialsTitle": "What buyers say",
       "testimonialsTodo": "[TODO: testimonials, only with the customer's written permission]"
     },
@@ -300,75 +294,13 @@
       "swatch": "Shade {number}",
       "viewList": "View list"
     },
-    "becomeDealer": {
-      "title": "Become a Rose dealer",
-      "description": "Apply to become a dealer or distributor for Rose, RS and Jai Plus embroidery thread in your city. Pan-India dispatch.",
-      "waPage": "become a dealer",
-      "h1": "Become a Rose dealer",
-      "intro": "Stock Rose, RS and Jai Plus embroidery thread in your city. Fill in the form and we'll call you.",
-      "whyTitle": "Why partner with us",
-      "why": [
-        {
-          "title": "Three brands",
-          "text": "Rose, RS and Jai Plus, across nylon, polyester, viscose, zari, metallic and bobbin thread."
-        },
-        {
-          "title": "Shade range",
-          "text": "[TODO: number of shades we offer]"
-        },
-        {
-          "title": "Pan-India dispatch",
-          "text": "We send by transport (LR) to any city in India."
-        },
-        {
-          "title": "Dealer support",
-          "text": "[TODO: what support dealers get]"
-        }
-      ],
-      "termsTitle": "Dealer terms",
-      "termsTodo": "[TODO: dealer terms, e.g. minimum order, margins, credit, territory]",
-      "formTitle": "Apply to be a dealer",
-      "name": "Your name",
-      "firm": "Firm name",
-      "city": "City",
-      "state": "State or UT",
-      "chooseState": "Choose",
-      "statesLabel": "States",
-      "utsLabel": "Union territories",
-      "gstin": "GSTIN (optional)",
-      "whatsapp": "WhatsApp number",
-      "whatsappHint": "10 digits, e.g. 98XXXXXXXX. +91 is fine too.",
-      "volume": "Your current monthly thread volume",
-      "volumeHint": "e.g. 50 boxes, or 200 kg",
-      "products": "Products you're interested in",
-      "brandsNow": "Brands you stock now (optional)",
-      "heard": "How did you hear about us?",
-      "heardOptions": [
-        "IndiaMART",
-        "Google",
-        "Instagram",
-        "Facebook",
-        "YouTube",
-        "LinkedIn",
-        "A dealer",
-        "Trade fair",
-        "Other"
-      ],
-      "submit": "Apply to be a dealer",
-      "success": "Application received. We'll call you within {callback}.",
-      "alsoWa": "Also send on WhatsApp",
-      "successWaOnly": "One last step: send your details to us on WhatsApp.",
-      "sendWa": "Send on WhatsApp",
-      "waDealer": "Hi, I'd like to become a Rose dealer. My details:"
-    },
     "findDealer": {
       "title": "Find a Rose dealer near you",
       "description": "Authorised dealers of Rose, RS and Jai Plus embroidery thread, listed by state and city.",
       "waPage": "find a dealer",
       "h1": "Find a dealer",
       "intro": "Authorised Rose dealers by state and city.",
-      "empty": "We're building our dealer network. Become a Rose dealer in your city.",
-      "emptyCta": "Apply to be a dealer",
+      "empty": "We're building our dealer network. Dealer details will appear here soon.",
       "call": "Call {firm}",
       "map": "Map"
     },

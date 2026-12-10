@@ -1,4 +1,4 @@
-// Small helpers shared by the enquiry and dealer forms.
+// Small helpers for the enquiry form.
 
 /** Form values as plain strings. Checkbox groups keep only the last value; callers join those themselves. */
 export const formFields = (form: HTMLFormElement): Record<string, string> =>

@@ -39,7 +39,6 @@ export const siteVars = {
   city: site.address.city,
   state: site.address.state,
   established: site.established,
-  callback: site.dealerCallbackTime,
   jurisdiction: site.jurisdictionCity,
   year,
 };

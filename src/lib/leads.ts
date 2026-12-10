@@ -6,7 +6,7 @@ import site from '../data/site.json';
 import { isSet } from './todo';
 import { getUtm, UTM_FIELDS } from './utm';
 
-export type LeadForm = 'enquiry' | 'dealer';
+export type LeadForm = 'enquiry';
 export type LeadFields = Record<string, string>;
 
 type Sender = (form: LeadForm, fields: LeadFields) => Promise<boolean>;
