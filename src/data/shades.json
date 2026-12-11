@@ -21,6 +21,6 @@
   { "number": "P20", "name": "", "hex": "#262626", "family": "greys", "products": ["rose-embroidery-nylon", "jai-plus-embroidery-nylon", "rs-embroidery-nylon", "rose-smart-silk", "rose-ss-4000", "rose-ss-6000", "rs-viscose", "rose-viscose", "bobbin-thread"], "placeholder": true },
   { "number": "P21", "name": "", "hex": "#FFFFFF", "family": "whites", "products": ["rose-embroidery-nylon", "jai-plus-embroidery-nylon", "rs-embroidery-nylon", "rose-smart-silk", "rose-ss-4000", "rose-ss-6000", "rs-viscose", "rose-viscose", "bobbin-thread"], "placeholder": true },
   { "number": "P22", "name": "", "hex": "#F1E6CC", "family": "whites", "products": ["rose-smart-silk", "rose-ss-4000", "rose-ss-6000", "rose-viscose"], "placeholder": true },
-  { "number": "P23", "name": "", "hex": "#C9A227", "family": "metallics", "products": ["rose-zari", "rose-metallic-yarn-badla"], "placeholder": true },
-  { "number": "P24", "name": "", "hex": "#B9BDC3", "family": "metallics", "products": ["rose-zari", "rose-metallic-yarn-badla"], "placeholder": true }
+  { "number": "P23", "name": "", "hex": "#C9A227", "family": "metallics", "products": ["rose-zari"], "placeholder": true },
+  { "number": "P24", "name": "", "hex": "#B9BDC3", "family": "metallics", "products": ["rose-zari"], "placeholder": true }
 ]

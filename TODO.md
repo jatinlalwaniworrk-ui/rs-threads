@@ -21,10 +21,10 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 
 ## Product pages (repeated)
 
-- Denier: `[TODO: confirm]` (8 pages)
-- Ply: `[TODO: confirm]` (8 pages)
-- Colourfastness: `[TODO: confirm]` (8 pages)
-- Recommended machine speed: `[TODO: confirm]` (8 pages)
+- Denier: `[TODO: confirm]` (7 pages)
+- Ply: `[TODO: confirm]` (7 pages)
+- Colourfastness: `[TODO: confirm]` (7 pages)
+- Recommended machine speed: `[TODO: confirm]` (7 pages)
 
 ## Embroidery thread, made in Rajasthan. Delivered across India. (`/`)
 
@@ -134,11 +134,10 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 
 Product photos and videos go in the product's `media` list in `src/data/products.json`; other pages: see Add photos in README.md. Never use stock photos of thread.
 
-- `/products`: Photo: Rose SS 4000 box; Photo: Rose SS 6000 box; Photo: RS Viscose box; Photo: Rose Viscose box; Photo: Rose Embroidery Nylon box; Photo: Jai Plus Embroidery Nylon box; Photo: RS Embroidery Nylon box; Photo: Rose Zari box; Photo: Bobbin Thread (Underthread) box; Photo: Rose Metallic Yarn (Badla) box
+- `/products`: Photo: Rose SS 4000 box; Photo: Rose SS 6000 box; Photo: RS Viscose box; Photo: Rose Viscose box; Photo: Rose Embroidery Nylon box; Photo: Jai Plus Embroidery Nylon box; Photo: RS Embroidery Nylon box; Photo: Rose Zari box; Photo: Bobbin Thread (Underthread) box
 - `/products/bobbin-thread`: Photo: Bobbin Thread (Underthread) packing; Photo: Bobbin Thread (Underthread) shade spread; Photo: embroidery close-up with Bobbin Thread (Underthread)
 - `/products/jai-plus-embroidery-nylon`: Photo: Jai Plus Embroidery Nylon packing; Photo: Jai Plus Embroidery Nylon shade spread; Photo: embroidery close-up with Jai Plus Embroidery Nylon
 - `/products/rose-embroidery-nylon`: Photo: Rose Embroidery Nylon packing; Photo: Rose Embroidery Nylon shade spread; Photo: embroidery close-up with Rose Embroidery Nylon
-- `/products/rose-metallic-yarn-badla`: Photo: Rose Metallic Yarn (Badla) packing; Photo: Rose Metallic Yarn (Badla) shade spread; Photo: embroidery close-up with Rose Metallic Yarn (Badla)
 - `/products/rose-ss-4000`: Photo: Rose SS 4000 packing; Photo: Rose SS 4000 shade spread; Photo: embroidery close-up with Rose SS 4000
 - `/products/rose-ss-6000`: Photo: Rose SS 6000 packing; Photo: Rose SS 6000 shade spread; Photo: embroidery close-up with Rose SS 6000
 - `/products/rose-viscose`: Photo: Rose Viscose packing; Photo: Rose Viscose shade spread; Photo: embroidery close-up with Rose Viscose

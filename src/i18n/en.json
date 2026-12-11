@@ -179,12 +179,12 @@
   "pages": {
     "home": {
       "title": "Embroidery thread manufacturer in Rajasthan, India",
-      "description": "Rose embroidery thread by Mirchumal Panjumal: nylon, polyester, viscose, zari and metallic thread in bulk for embroiderers, dealers and garment makers. Pan-India dispatch. Get rates on WhatsApp.",
+      "description": "Rose embroidery thread by Mirchumal Panjumal: nylon, polyester, viscose and zari thread in bulk for embroiderers, dealers and garment makers. Pan-India dispatch. Get rates on WhatsApp.",
       "waPage": "home",
       "heroAlt": "Rose embroidery thread cones in a row on a wooden shelf, from yellow to blue",
       "eyebrow": "Embroidery thread manufacturer in Rajasthan",
       "h1": "Embroidery thread, made in Rajasthan. Delivered across India.",
-      "lead": "Nylon, polyester, viscose, zari and metallic embroidery thread in bulk for machine owners, dealers and garment makers. Ask for rates on WhatsApp. We dispatch by transport (LR).",
+      "lead": "Nylon, polyester, viscose and zari embroidery thread in bulk for machine owners, dealers and garment makers. Ask for rates on WhatsApp. We dispatch by transport (LR).",
       "ctaPrimary": "Get rates on WhatsApp",
       "ctaSecondary": "See shade card",
       "stripTodo": "[TODO: these are placeholder shades. Replace them in shades.json]",
@@ -229,7 +229,7 @@
     },
     "products": {
       "title": "Embroidery thread catalogue: nylon, polyester, viscose and zari",
-      "description": "Embroidery nylon, polyester, viscose, zari, metallic badla and bobbin thread from Rose, RS and Jai Plus. Packing, lengths and shades. Wholesale rates on WhatsApp.",
+      "description": "Embroidery nylon, polyester, viscose, zari and bobbin thread from Rose, RS and Jai Plus. Packing, lengths and shades. Wholesale rates on WhatsApp.",
       "waPage": "products",
       "h1": "Products",
       "intro": "Two ranges: embroidery nylon and embroidery thread. Open a product for packing, shades and rates.",
