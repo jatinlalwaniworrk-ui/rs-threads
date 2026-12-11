@@ -26,7 +26,7 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 - Colourfastness: `[TODO: confirm]` (8 pages)
 - Recommended machine speed: `[TODO: confirm]` (8 pages)
 
-## Embroidery thread manufacturer in Rajasthan, supplying all of India (`/`)
+## Embroidery thread, made in Rajasthan. Delivered across India. (`/`)
 
 - `[TODO: these are placeholder shades. Replace them in shades.json]`
 - …k us for quality details before you order. Lab test reports: `[TODO: only if we have real ones]`
