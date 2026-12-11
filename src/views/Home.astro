@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import PhotoPlaceholder from '../components/PhotoPlaceholder.astro';
+import { Picture } from 'astro:assets';
+import heroImage from '../assets/home/hero-rose-cones-shelf.jpg';
 import Text from '../components/Text.astro';
 import WhatsAppLink from '../components/WhatsAppLink.astro';
 import testimonials from '../data/testimonials.json';
@@ -32,7 +33,16 @@ const approved = (testimonials as Testimonial[]).filter((x) => x.permission === 
   <section class="hero">
     <div class="container hero__grid">
       <div class="hero__media">
-        <PhotoPlaceholder label={h.heroPhoto} />
+        <Picture
+          src={heroImage}
+          alt={h.heroAlt}
+          formats={['avif', 'webp']}
+          widths={[640, 960, 1280, 1536]}
+          sizes="(min-width: 72rem) 70rem, 100vw"
+          class="hero__img"
+          loading="eager"
+          fetchpriority="high"
+        />
         <div class="shade-strip" aria-hidden="true">
           {shades.map((s) => <span style={`background:${s.hex}`} />)}
         </div>
