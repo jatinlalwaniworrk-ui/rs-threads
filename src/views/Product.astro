@@ -80,9 +80,38 @@ const productLd = {
   <div class="container product-layout" style="padding-bottom: 48px">
     <ul class="gallery" aria-label={fill(h.gallery, vars)}>
       {media.length > 0
-        ? media.map((item, i) => <li><ProductMedia item={item} size="gallery" eager={i === 0} /></li>)
+        ? media.map((item, i) => (
+            <li>
+              <button
+                type="button"
+                class="gallery__open"
+                data-viewer-open={i}
+                aria-label={fill(h.viewer.open, { n: i + 1, total: media.length, alt: item.alt })}
+              >
+                <ProductMedia item={item} size="gallery" eager={i === 0} />
+              </button>
+            </li>
+          ))
         : h.photos.map((label) => <li><PhotoPlaceholder label={fill(label, vars)} /></li>)}
     </ul>
+
+    {media.length > 0 && (
+      <dialog class="viewer" data-viewer aria-label={fill(h.gallery, vars)}>
+        <ul class="viewer__slides">
+          {media.map((item, i) => (
+            <li class="viewer__slide" data-viewer-slide={i} hidden><ProductMedia item={item} size="viewer" /></li>
+          ))}
+        </ul>
+        <button type="button" class="viewer__btn viewer__close" data-viewer-close aria-label={h.viewer.close}><Icon name="close" /></button>
+        {media.length > 1 && (
+          <>
+            <button type="button" class="viewer__btn viewer__prev" data-viewer-step="-1" aria-label={h.viewer.prev}><Icon name="arrow" /></button>
+            <button type="button" class="viewer__btn viewer__next" data-viewer-step="1" aria-label={h.viewer.next}><Icon name="arrow" /></button>
+            <p class="viewer__count" aria-live="polite" data-viewer-count data-template={h.viewer.count}></p>
+          </>
+        )}
+      </dialog>
+    )}
 
     <div class="stack">
       <h1>{p.name}</h1>
@@ -141,3 +170,7 @@ const productLd = {
     </section>
   )}
 </Base>
+
+<script>
+  import '../scripts/viewer';
+</script>

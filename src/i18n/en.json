@@ -251,6 +251,13 @@
         "Photo: embroidery close-up with {product}"
       ],
       "gallery": "Photos of {product}",
+      "viewer": {
+        "open": "Open photo {n} of {total}: {alt}",
+        "close": "Close",
+        "prev": "Previous photo",
+        "next": "Next photo",
+        "count": "{n} / {total}"
+      },
       "brand": "Brand",
       "fibreLabels": { "yarn": "Yarn", "thread": "Thread" },
       "putUp": "Put-up",

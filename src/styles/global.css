@@ -457,6 +457,52 @@ mark.todo {
 .gallery picture { display: block; }
 /* Square tiles; portrait photos sit inside the tile without cropping. */
 .media--gallery { aspect-ratio: 1; object-fit: contain; }
+
+.gallery__open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.gallery__open:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+
+/* Full-screen photo viewer (src/scripts/viewer.ts) */
+
+.viewer {
+  width: 100vw; height: 100dvh; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0;
+  background: rgb(20 20 19 / 0.96); color: var(--white);
+  touch-action: pan-y;
+}
+.viewer::backdrop { background: rgb(20 20 19 / 0.96); }
+.viewer__slides { list-style: none; margin: 0; padding: 0; height: 100%; }
+.viewer__slide { height: 100%; display: grid; place-items: center; padding: 64px 12px 80px; }
+.viewer__slide[hidden] { display: none; }
+.viewer__slide picture { display: contents; }
+.media--viewer {
+  width: auto; height: auto; max-width: calc(100vw - 24px); max-height: calc(100dvh - 144px);
+  object-fit: contain; background: var(--white);
+}
+.viewer__btn {
+  position: absolute; display: grid; place-items: center;
+  width: 48px; height: 48px; border: 0; border-radius: 50%;
+  background: rgb(255 255 255 / 0.14); color: var(--white); cursor: pointer;
+}
+.viewer__btn:hover { background: rgb(255 255 255 / 0.28); }
+.viewer__btn:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+.viewer__btn svg { width: 24px; height: 24px; }
+.viewer__close { top: 8px; right: 8px; }
+/* Phones: arrows sit in the bottom bar beside the counter, clear of the video controls. */
+.viewer__prev, .viewer__next { bottom: 12px; }
+.viewer__prev { left: 8px; }
+.viewer__prev svg { transform: scaleX(-1); }
+.viewer__next { right: 8px; }
+.viewer__count { position: absolute; left: 64px; right: 64px; bottom: 26px; margin: 0; text-align: center; font-size: 0.875rem; pointer-events: none; }
+@media (min-width: 900px) {
+  .viewer__slide { padding: 56px 88px; }
+  .media--viewer { max-width: calc(100vw - 176px); max-height: calc(100dvh - 112px); }
+  .viewer__prev, .viewer__next { bottom: auto; top: 50%; translate: 0 -50%; }
+  .viewer__count { bottom: 18px; }
+  .viewer__close { top: 16px; right: 16px; }
+  .viewer__prev { left: 24px; }
+  .viewer__next { right: 24px; }
+}
+html:has(.viewer[open]) { overflow: hidden; }
 @media (min-width: 900px) {
   .gallery { grid-auto-flow: row; grid-template-columns: 1fr 1fr; margin-inline: 0; padding-inline: 0; overflow: visible; }
 }

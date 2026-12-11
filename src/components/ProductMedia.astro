@@ -1,23 +1,29 @@
 ---
 // One photo or video from a product's "media" list in products.json.
-// size "thumb" is the product list card, "gallery" is the product page.
+// size "thumb" is the product list card, "gallery" a tile on the product page,
+// "viewer" the full-screen pop-up that opens when a tile is clicked.
 import { Picture, getImage } from 'astro:assets';
 import { productImage, videoSrc, type MediaItem } from '../lib/media';
 
 interface Props {
   item: MediaItem;
-  size: 'thumb' | 'gallery';
+  size: 'thumb' | 'gallery' | 'viewer';
   eager?: boolean;
 }
 
 const { item, size, eager = false } = Astro.props;
-const widths = size === 'thumb' ? [192, 360, 540] : [480, 720, 1080, 1440];
-const sizes = size === 'thumb'
-  ? '(min-width: 1100px) 340px, (min-width: 768px) 45vw, 96px'
-  : '(min-width: 900px) 300px, 84vw';
+const widths = { thumb: [192, 360, 540], gallery: [480, 720, 1080, 1440], viewer: [1080, 1600, 2000] }[size];
+const sizes = {
+  thumb: '(min-width: 1100px) 340px, (min-width: 768px) 45vw, 96px',
+  gallery: '(min-width: 900px) 300px, 84vw',
+  viewer: '100vw',
+}[size];
 const poster = item.type === 'video'
   ? await getImage({ src: productImage(item.poster), width: 720, format: 'webp' })
   : undefined;
+// Gallery tiles sit inside a button, so their video plays silently with no controls.
+// The pop-up video has controls and is started by src/scripts/viewer.ts when it opens.
+const inViewer = size === 'viewer';
 ---
 {item.type === 'photo' ? (
   <Picture
@@ -36,8 +42,10 @@ const poster = item.type === 'video'
     src={videoSrc(item.file)}
     poster={poster?.src}
     aria-label={item.alt}
-    autoplay muted loop playsinline controls
-    preload="metadata"
+    autoplay={!inViewer}
+    controls={inViewer}
+    muted loop playsinline
+    preload={inViewer ? 'none' : 'metadata'}
     disablepictureinpicture
     width="720" height="720"
   ></video>
