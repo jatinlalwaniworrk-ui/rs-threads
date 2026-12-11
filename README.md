@@ -143,9 +143,23 @@ Its button on the Downloads page starts working on the next deploy. Keep each PD
 
 ## Add photos
 
+### Product photos and videos
+
+Each product's photos and videos are listed under `media` in `src/data/products.json` (see Rose Smart Silk). The first photo also shows on the Products list. A product with no `media` keeps its placeholder blocks.
+
+1. Photos: save as JPG (about 2000 px on the long side) in `src/assets/products/`, named after the product, e.g. `rose-ss-4000-1.jpg`. The build makes the smaller WebP/AVIF sizes itself.
+2. Videos: save as H.264 MP4, about 720 px, under 3 MB, with no sound, in `public/media/`. Add a still from the video as a JPG in `src/assets/products/` for the `poster`.
+3. Add the files to the product's `media` list in the order they should show:
+   `{ "type": "photo", "file": "rose-ss-4000-1.jpg", "alt": "What the photo shows" }`
+   `{ "type": "video", "file": "rose-ss-4000.mp4", "poster": "rose-ss-4000-video-poster.jpg", "alt": "What the clip shows" }`
+
+iPhone photos and videos carry the GPS location of where they were taken. Strip it before adding them (exporting from Photos with Location off, or re-saving, does this): this repo is public.
+
+### Other pages
+
 1. Save photos as WebP, about 1600 px wide (use squoosh.app), in `public/images/`.
 2. Replace the matching placeholder in the page file under `src/views/`, for example:
-   `<img src="/images/rose-ss-4000-box.webp" alt="Rose SS 4000 box" width="1600" height="1200" loading="lazy" />`
+   `<img src="/images/about-team.webp" alt="Our team" width="1600" height="1200" loading="lazy" />`
 
 Never use stock photos of thread.
 

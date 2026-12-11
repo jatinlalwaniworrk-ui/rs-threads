@@ -2,8 +2,11 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PhotoPlaceholder from '../components/PhotoPlaceholder.astro';
+import ProductMedia from '../components/ProductMedia.astro';
 import Text from '../components/Text.astro';
 import WhatsAppLink from '../components/WhatsAppLink.astro';
+import { getImage } from 'astro:assets';
+import { firstPhoto, mediaOf, productImage } from '../lib/media';
 import { products, site, type Product } from '../lib/site';
 import { clean, fill, isSet } from '../lib/todo';
 import { localePath, useStrings, type Lang } from '../i18n';
@@ -27,6 +30,9 @@ const putUp = p.length && isSet(p.length) ? `${p.length} ${p.putUp.toLowerCase()
 const title = fill(h.titleTemplate, { product: p.name, fibre: isSet(fibre) ? fibre.toLowerCase() : '', putUp });
 const description = fill(h.descriptionTemplate, { description: p.description });
 const related = products.filter((x) => x.group === p.group && x.slug !== p.slug);
+const media = mediaOf(p);
+const cover = firstPhoto(p);
+const coverImage = cover ? await getImage({ src: productImage(cover.file), width: 1200, format: 'jpg' }) : undefined;
 
 // Each row shows only when the product has that field in products.json.
 const has = (row: (string | undefined)[]): row is [string, string] => row[1] !== undefined;
@@ -52,6 +58,7 @@ const productLd = {
   category: group,
   url: new URL(withBase(`/products/${p.slug}`), Astro.site).href,
   manufacturer: { '@type': 'Organization', name: site.legalName },
+  ...(coverImage && { image: new URL(coverImage.src, Astro.site).href }),
   ...(isSet(p.brand) && { brand: { '@type': 'Brand', name: p.brand } }),
   ...(isSet(fibre) && { material: fibre }),
   additionalProperty: [...specs.slice(2), ...order]
@@ -72,7 +79,9 @@ const productLd = {
 
   <div class="container product-layout" style="padding-bottom: 48px">
     <ul class="gallery" aria-label={fill(h.gallery, vars)}>
-      {h.photos.map((label) => <li><PhotoPlaceholder label={fill(label, vars)} /></li>)}
+      {media.length > 0
+        ? media.map((item, i) => <li><ProductMedia item={item} size="gallery" eager={i === 0} /></li>)
+        : h.photos.map((label) => <li><PhotoPlaceholder label={fill(label, vars)} /></li>)}
     </ul>
 
     <div class="stack">

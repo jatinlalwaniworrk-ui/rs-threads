@@ -10,7 +10,30 @@
     "length": "2,000 m",
     "packing": "12 cones per box",
     "unit": "box",
-    "description": "Polyester embroidery thread on Y-cones of 2,000 m, packed 12 cones per box."
+    "description": "Polyester embroidery thread on Y-cones of 2,000 m, packed 12 cones per box.",
+    "media": [
+      {
+        "type": "photo",
+        "file": "rose-smart-silk-1.jpg",
+        "alt": "Three Rose Smart Silk cones in blue, pink and navy"
+      },
+      {
+        "type": "video",
+        "file": "rose-smart-silk.mp4",
+        "poster": "rose-smart-silk-video-poster.jpg",
+        "alt": "Short clip of Rose Smart Silk cones in navy and pink"
+      },
+      {
+        "type": "photo",
+        "file": "rose-smart-silk-2.jpg",
+        "alt": "Six Rose Smart Silk cones stacked: beige, yellow, green, blue, pink and navy"
+      },
+      {
+        "type": "photo",
+        "file": "rose-smart-silk-3.jpg",
+        "alt": "Rose Smart Silk cones in blue, pink and navy, showing the thread sheen"
+      }
+    ]
   },
   {
     "slug": "rose-ss-4000",

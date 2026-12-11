@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import PhotoPlaceholder from '../components/PhotoPlaceholder.astro';
+import ProductMedia from '../components/ProductMedia.astro';
 import Text from '../components/Text.astro';
+import { firstPhoto } from '../lib/media';
 import { products } from '../lib/site';
 import { fill } from '../lib/todo';
 import { localePath, useStrings, type Lang } from '../i18n';
@@ -48,7 +50,9 @@ const fibreLabel = (key: string) => t.fibres[key as keyof typeof t.fibres] ?? ke
       {products.map((p) => (
         <li data-group={p.group} data-fibre={p.fibre}>
           <article class="product-item">
-            <PhotoPlaceholder label={fill(t.pages.product.photos[0], { product: p.name })} shape="square" />
+            {firstPhoto(p)
+              ? <ProductMedia item={firstPhoto(p)!} size="thumb" />
+              : <PhotoPlaceholder label={fill(t.pages.product.photos[0], { product: p.name })} shape="square" />}
             <div>
               <h2><a href={lp(`/products/${p.slug}`)}>{p.name}</a></h2>
               <p><Text t={[fibreLabel(p.fibre), p.putUp, p.length ?? p.weight].filter(Boolean).join(' · ')} /></p>

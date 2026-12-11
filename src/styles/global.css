@@ -427,6 +427,9 @@ mark.todo {
 .product-item { display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 16px 0; align-items: center; }
 .product-item .photo-ph { aspect-ratio: 1; padding: 6px; font-size: 0.6875rem; gap: 4px; }
 .product-item .photo-ph svg { width: 20px; height: 20px; }
+.product-item picture { display: block; }
+.media { display: block; width: 100%; height: auto; background: #fff; }
+.media--thumb { aspect-ratio: 1; object-fit: cover; }
 .product-item h2 { margin: 0 0 2px; font-size: 1.0625rem; }
 .product-item h2 a { color: var(--ink); text-decoration: none; }
 .product-item h2 a::after { content: ''; position: absolute; inset: 0; }
@@ -438,6 +441,7 @@ mark.todo {
   .product-list > li { border-top: 1px solid var(--line); border-bottom: 0; }
   .product-item { grid-template-columns: 1fr; align-items: start; padding: 20px 0 28px; }
   .product-item .photo-ph { aspect-ratio: 4 / 3; font-size: 0.8125rem; }
+  .media--thumb { aspect-ratio: 4 / 3; }
 }
 @media (min-width: 1100px) { .product-list { grid-template-columns: repeat(3, 1fr); } }
 
@@ -450,6 +454,9 @@ mark.todo {
   list-style: none;
 }
 .gallery > li { scroll-snap-align: start; }
+.gallery picture { display: block; }
+/* Square tiles; portrait photos sit inside the tile without cropping. */
+.media--gallery { aspect-ratio: 1; object-fit: contain; }
 @media (min-width: 900px) {
   .gallery { grid-auto-flow: row; grid-template-columns: 1fr 1fr; margin-inline: 0; padding-inline: 0; overflow: visible; }
 }

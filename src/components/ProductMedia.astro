@@ -1,0 +1,44 @@
+---
+// One photo or video from a product's "media" list in products.json.
+// size "thumb" is the product list card, "gallery" is the product page.
+import { Picture, getImage } from 'astro:assets';
+import { productImage, videoSrc, type MediaItem } from '../lib/media';
+
+interface Props {
+  item: MediaItem;
+  size: 'thumb' | 'gallery';
+  eager?: boolean;
+}
+
+const { item, size, eager = false } = Astro.props;
+const widths = size === 'thumb' ? [192, 360, 540] : [480, 720, 1080, 1440];
+const sizes = size === 'thumb'
+  ? '(min-width: 1100px) 340px, (min-width: 768px) 45vw, 96px'
+  : '(min-width: 900px) 300px, 84vw';
+const poster = item.type === 'video'
+  ? await getImage({ src: productImage(item.poster), width: 720, format: 'webp' })
+  : undefined;
+---
+{item.type === 'photo' ? (
+  <Picture
+    src={productImage(item.file)}
+    alt={item.alt}
+    formats={['avif', 'webp']}
+    widths={widths}
+    sizes={sizes}
+    class:list={['media', `media--${size}`]}
+    loading={eager ? 'eager' : 'lazy'}
+    fetchpriority={eager ? 'high' : undefined}
+  />
+) : (
+  <video
+    class:list={['media', `media--${size}`]}
+    src={videoSrc(item.file)}
+    poster={poster?.src}
+    aria-label={item.alt}
+    autoplay muted loop playsinline controls
+    preload="metadata"
+    disablepictureinpicture
+    width="720" height="720"
+  ></video>
+)}

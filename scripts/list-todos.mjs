@@ -110,7 +110,7 @@ for (const p of pages) {
 
 line('## Photos needed');
 line();
-line('Put compressed WebP photos in `public/images/` and replace the placeholder blocks. Never use stock photos of thread.');
+line('Product photos and videos go in the product\'s `media` list in `src/data/products.json`; other pages: see Add photos in README.md. Never use stock photos of thread.');
 line();
 const seenPhotos = new Set();
 for (const p of pages) {
