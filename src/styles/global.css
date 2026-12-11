@@ -151,10 +151,15 @@ mark.todo {
 
 .site-header {
   position: sticky; top: 0; z-index: 40;
+  border-bottom: 1px solid rgb(0 0 0 / 0.08);
+}
+/* The frosted background sits on its own layer: a backdrop-filter on the header itself would trap
+   the fixed-position mobile menu inside the 60px header. */
+.site-header::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
   background: rgb(255 255 255 / 0.82);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid rgb(0 0 0 / 0.08);
 }
 .site-header__inner { display: flex; align-items: center; gap: 4px; height: var(--header-h); }
 .site-header__logo { display: flex; align-items: center; margin-right: auto; padding: 4px 0; }
