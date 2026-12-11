@@ -1,7 +1,7 @@
 ---
 // Full business details block for About and Contact. Buyers use it to check we're a real business.
 import Text from './Text.astro';
-import { site, fullAddress, gstPortalUrl, linkOr404, withMark, telHref, mailHref } from '../lib/site';
+import { site, fullAddress, linkOr404, withMark, telHref, mailHref } from '../lib/site';
 import { isSet } from '../lib/todo';
 import type { Strings } from '../i18n';
 
@@ -26,13 +26,6 @@ const showBadge = site.indiamartBadge.trim() !== '';
     <div>
       <dt>{b.brands}</dt>
       <dd>{brands}{site.brands.some((x) => !isSet(x.trademark)) && <> <Text t="[TODO: trademark status per brand]" /></>}</dd>
-    </div>
-    <div>
-      <dt>{b.gstin}</dt>
-      <dd>
-        <Text t={site.gstin} />
-        {' '}<a href={gstPortalUrl} target="_blank" rel="noopener" class="small">{b.verifyGstin}</a>
-      </dd>
     </div>
     {showUdyam && <div><dt>{b.udyam}</dt><dd><Text t={site.udyam} /></dd></div>}
     <div><dt>{b.established}</dt><dd><Text t={site.established} /></dd></div>

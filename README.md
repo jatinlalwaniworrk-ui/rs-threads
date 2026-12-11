@@ -30,7 +30,6 @@ You can edit any of these on github.com: open the file, click the pencil, change
 Open `src/data/site.json` and replace the `[TODO...]` text with the real value. Keep the quotes. Examples:
 
 ```json
-"gstin": "08XXXXX0000X1Z5",
 "phone": "+91 98765 43210",
 "hours": "Mon to Sat, 10 AM to 7 PM",
 "links": { "indiamart": "https://www.indiamart.com/your-page/" }

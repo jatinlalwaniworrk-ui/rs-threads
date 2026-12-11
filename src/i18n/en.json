@@ -42,8 +42,6 @@
     "legalName": "Legal name",
     "businessType": "Business type",
     "brands": "Trading brands",
-    "gstin": "GSTIN",
-    "verifyGstin": "Verify on the GST portal",
     "udyam": "Udyam (MSME) registration",
     "established": "Established",
     "address": "Address",

@@ -31,7 +31,6 @@ const links = [
         <h2 id="footer-business">{t.footer.business}</h2>
         <ul class="footer-details">
           <li><strong>{site.legalName}</strong></li>
-          <li>{b.gstin}: <Text t={site.gstin} /></li>
           <li><Text t={fullAddress} /></li>
           <li>{b.phone}: {isSet(site.phone) ? <a href={telHref}>{site.phone}</a> : <Text t={site.phone} />}</li>
           <li>{b.email}: <a href={mailHref}>{site.email}</a></li>

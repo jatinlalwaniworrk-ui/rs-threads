@@ -86,7 +86,7 @@ line();
 line('## Before launch');
 line();
 if (isTodo(site.whatsapp)) line('- **WhatsApp number** (`whatsapp` in site.json). Until it is set, every WhatsApp button and the enquiry list go to the 404 page.');
-line('- **GSTIN, address, phone and business hours.** Shown in the footer of every page and checked by buyers before they call.');
+line('- **Address, phone and business hours.** Shown in the footer of every page and checked by buyers before they call.');
 line('- **Domain** (`domain` in site.json). Until it is set, share links use the temporary address and search engines are asked not to list the site.');
 line('- **Lead alerts.** The site is on GitHub Pages, so form leads are only saved once the Google Sheet below is set up. For an email per lead, move to Netlify (see README.md).');
 line('- **Google Sheet.** Deploy `scripts/google-apps-script.gs` as a web app (steps in README.md) and put its URL in `leads.appsScriptUrl`.');

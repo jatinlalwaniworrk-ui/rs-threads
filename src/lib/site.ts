@@ -17,7 +17,6 @@ export const linkOr404 = (url: string): string => (isSet(url) ? url : NOT_FOUND)
 export const telHref = isSet(site.phone) ? `tel:${site.phone.replace(/[^\d+]/g, '')}` : NOT_FOUND;
 export const mailHref = isSet(site.email) ? `mailto:${site.email}` : NOT_FOUND;
 
-export const gstPortalUrl = 'https://services.gst.gov.in/services/searchtp';
 
 /** "Rose™", or "Rose®" once site.json says the mark is registered. */
 export function withMark(brand: string): string {

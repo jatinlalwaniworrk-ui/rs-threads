@@ -60,7 +60,6 @@ const organization = {
   logo: new URL(withBase('/logo.png'), Astro.site).href,
   email: site.email,
   ...(isSet(site.phone) && { telephone: site.phone }),
-  ...(isSet(site.gstin) && { taxID: site.gstin }),
   ...(isSet(site.established) && { foundingDate: site.established }),
   address,
   brand: site.brands.map((b) => ({ '@type': 'Brand', name: b.name })),

@@ -5,7 +5,7 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 
 ## Before launch
 
-- **GSTIN, address, phone and business hours.** Shown in the footer of every page and checked by buyers before they call.
+- **Address, phone and business hours.** Shown in the footer of every page and checked by buyers before they call.
 - **Domain** (`domain` in site.json). Until it is set, share links use the temporary address and search engines are asked not to list the site.
 - **Lead alerts.** The site is on GitHub Pages, so form leads are only saved once the Google Sheet below is set up. For an email per lead, move to Netlify (see README.md).
 - **Google Sheet.** Deploy `scripts/google-apps-script.gs` as a web app (steps in README.md) and put its URL in `leads.appsScriptUrl`.
@@ -13,8 +13,7 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 
 ## Every page (header and footer)
 
-- GSTIN: `[TODO]`
-- `[TODO: factory/office address]`, `[TODO: city]`, Rajasthan `[TODO: PIN]`
+- Mirchumal Panjumal: `[TODO: factory/office address]`, `[TODO: city]`, Rajasthan `[TODO: PIN]`
 - Phone: `[TODO]`
 - Business hours: `[TODO: e.g. Mon to Sat, 10 AM to 7 PM]`
 - …Our bank details never change over a message or email. Call `[TODO]`
@@ -59,7 +58,6 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 - How our thread is made `[TODO: confirm]`
 - Business type: `[TODO: proprietorship / partnership / LLP / private limited]`
 - Rose™, RS™, Jai Plus™ `[TODO: trademark status per brand]`
-- GSTIN: `[TODO]`
 - Udyam (MSME) registration: `[TODO, or remove]`
 - Established: `[TODO: year]`
 - Address: `[TODO: factory/office address]`, `[TODO: city]`, Rajasthan `[TODO: PIN]`
@@ -75,7 +73,6 @@ Most values live in `src/data/site.json` (see README.md). Fix them, then run `np
 - Open in Google Maps: `[TODO: the map shows once the address is filled in]`
 - Business type: `[TODO: proprietorship / partnership / LLP / private limited]`
 - Rose™, RS™, Jai Plus™ `[TODO: trademark status per brand]`
-- GSTIN: `[TODO]`
 - Udyam (MSME) registration: `[TODO, or remove]`
 - Established: `[TODO: year]`
 - Phone: `[TODO]`
@@ -157,7 +154,6 @@ Product photos and videos go in the product's `media` list in `src/data/products
 - `brands.1.trademark`: [TODO]
 - `brands.2.trademark`: [TODO]
 - `established`: [TODO: year]
-- `gstin`: [TODO]
 - `udyam`: [TODO, or remove]
 - `address.street`: [TODO: factory/office address]
 - `address.city`: [TODO: city]
