@@ -176,7 +176,6 @@ Product photos and videos go in the product's `media` list in `src/data/products
 - `links.justdial`: [TODO: URL]
 - `links.googleBusiness`: [TODO: URL]
 - `links.googleReviews`: [TODO: URL]
-- `links.instagram`: [TODO: URL]
 - `links.facebook`: [TODO: URL]
 - `links.youtube`: [TODO: URL]
 - `links.linkedin`: [TODO: URL]
